@@ -1,0 +1,8 @@
+# Runtime outputs only; reference outputs are versioned.
+runs/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.env
