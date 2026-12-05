@@ -1,0 +1,24 @@
+{
+  "doi": "10.24432/C5TG7T",
+  "license": "CC BY 4.0",
+  "accessed_utc": "2026-12-05T11:09:08.942585+00:00",
+  "official_download": true,
+  "files": [
+    {
+      "file": "source_0.zip",
+      "source": "https://archive.ics.uci.edu/ml/machine-learning-databases/00320/student.zip",
+      "sha256": "4f671ae4598c20bb4e64de0f65931c98a609a52e383604e2601bd8f7e3822427"
+    },
+    {
+      "file": "student-mat.csv",
+      "source": "https://archive.ics.uci.edu/ml/machine-learning-databases/00320/student.zip::student-mat.csv",
+      "sha256": "e47f9ee225e1ee6e69b7564e6dac7123e80b8486677fe111f351964cef5dec80"
+    },
+    {
+      "file": "student-por.csv",
+      "source": "https://archive.ics.uci.edu/ml/machine-learning-databases/00320/student.zip::student-por.csv",
+      "sha256": "a7594a11d7771c0efe1a740824e0e833da9c4cad07c39a9766a874575563fb3f"
+    }
+  ],
+  "download_errors": []
+}

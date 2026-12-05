@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this companion code, please cite it and the UCI dataset."
+title: "Applied Computational Statistics with Python and R: Student Performance"
+type: software
+authors:
+  - family-names: Budiasto
+    given-names: Jarot
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/maroriver/applied-statistics-student-performance"
+keywords:
+  - computational statistics
+  - statistical inference
+  - educational data analysis
+  - reproducibility
+references:
+  - type: data
+    title: "Student Performance"
+    authors:
+      - family-names: Cortez
+        given-names: Paulo
+    year: 2008
+    doi: 10.24432/C5TG7T
+    url: "https://archive.ics.uci.edu/dataset/320/student-performance"
+    license: CC-BY-4.0

@@ -1,0 +1,14 @@
+# Metode statistik
+
+- Unit: satu catatan siswa–mata pelajaran; respons utama G3. Estimand utama: rata-rata G3 dan ketidakpastian berdasarkan asumsi inferensi.
+- Data: 649 baris Portugis, tanpa nilai hilang/duplikasi identik; pertahankan 15 G3 nol. Nilai tidak valid atau hash berbeda menghentikan reproduksi.
+- Konfigurasi: master seed 42, random streams dengan SeedSequence, B=10.000, tingkat signifikansi 0,05 dan CI 95% individual.
+- Monte Carlo: sampling dengan pengembalian dari distribusi empiris, n=5,10,30,50,100; pembagi N untuk SD populasi referensi. Bootstrap mean percentile dan BCa (midrank bias correction dan delete-one acceleration), median percentile, resampling terpisah untuk dua kelompok, paired bootstrap untuk pasangan dan korelasi, row-wise pairs bootstrap regresi. Laporkan 9.973 replikasi valid dari 10.000 pada bootstrap Model A; rank-deficient draws tidak digunakan. Jackknife mean dan Pearson.
+- Studentized permutation: pengacakan label, ukuran grup tetap, ekor absolut dua arah dan plus-one correction. Ketepatan eksak memerlukan exchangeability; studentization tidak menjamin validitas untuk semua desain.
+- Empat hipotesis utama: Welch t F−M, paired t G3−G1, Welch ANOVA studytime, Spearman absences–G3. Koreksi Holm bersama; keluarga post-hoc dan korelasi eksploratif dikoreksi terpisah. Mann–Whitney, Wilcoxon, Kruskal–Wallis dan Dunn adalah pembanding dengan estimand/asumsi yang tidak selalu sama. Cohen dz, Hedges g dan rank-based effects diinterpretasikan sesuai definisi.
+- Regresi R0: absences. Model A: age, sex, school, address, Medu, Fedu, studytime, failures, absences, schoolsup, famsup, internet. Model B: A + G1 + G2. Kategori faktor menggunakan treatment coding; Medu/Fedu referensi terendah, analisis tambahan referensi 2. OLS dengan HC3; model A/B pada sampel sama. Wald block tests, koreksi Holm, residual, leverage, Cook, VIF dan GVIF. Optimasi BFGS pada prediktor berskala dibandingkan least squares.
+- PCA: age, absences, G1, G2; standardisasi dan full SVD. G3 tidak termasuk fitur. Bedakan koefisien eigenvector dari korelasi variabel–skor. Dua komponen untuk visualisasi, tiga mencapai ambang deskriptif 80%.
+- Sensitivitas: G3>0, log1p(absences), metode alternatif, sekolah, school-stratified bootstrap, G2 saja, perbandingan Matematika, dan parameterisasi kategori. Tidak menggantikan analisis utama.
+- R: 16 pemeriksaan deterministik terpilih; 48 baris koefisien/HC3 pada matriks desain Python. Tidak mencakup resampling lintas bahasa atau pengkodean faktor independen.
+
+Rujukan metode: James et al. (2023), *An Introduction to Statistical Learning: With Applications in Python* (Springer); Rousselet, Pernet & Wilcox (2023), *An introduction to the bootstrap*, https://doi.org/10.15626/mp.2019.2058; Greenacre et al. (2022), *Principal component analysis*, https://doi.org/10.1038/s43586-022-00184-w. Lihat daftar pustaka bab buku untuk pembahasan lebih lengkap.

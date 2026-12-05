@@ -1,0 +1,7 @@
+variable,lower,upper,flagged
+age,13.0,21.0,1
+absences,-9.0,15.0,21
+G1,5.5,17.5,16
+G2,5.5,17.5,25
+G3,4.0,20.0,16
+grade_change,-1.5,2.5,86

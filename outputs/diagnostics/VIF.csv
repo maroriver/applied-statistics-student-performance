@@ -1,0 +1,48 @@
+model,term,vif
+R0,absences,1.0
+A,"C(sex, Treatment(reference='F'))[T.M]",1.1577324151472543
+A,"C(school, Treatment(reference='GP'))[T.MS]",1.3611797432715593
+A,"C(address, Treatment(reference='U'))[T.R]",1.1902918313133588
+A,C(Medu)[T.1],20.22929935295389
+A,C(Medu)[T.2],24.158428805612747
+A,C(Medu)[T.3],20.35691210000134
+A,C(Medu)[T.4],24.20104752158247
+A,C(Fedu)[T.1],19.893383251761712
+A,C(Fedu)[T.2],22.473217936903303
+A,C(Fedu)[T.3],17.15386851269468
+A,C(Fedu)[T.4],17.30923641505019
+A,"C(studytime, Treatment(reference=1))[T.2]",1.4670727977131552
+A,"C(studytime, Treatment(reference=1))[T.3]",1.4270291113508273
+A,"C(studytime, Treatment(reference=1))[T.4]",1.1745472685580087
+A,"C(failures, Treatment(reference=0))[T.1]",1.180474486022769
+A,"C(failures, Treatment(reference=0))[T.2]",1.1086959915437449
+A,"C(failures, Treatment(reference=0))[T.3]",1.089781081553974
+A,"C(schoolsup, Treatment(reference='no'))[T.yes]",1.1014365947693527
+A,"C(famsup, Treatment(reference='no'))[T.yes]",1.089161504966835
+A,"C(internet, Treatment(reference='no'))[T.yes]",1.1615079144328557
+A,age,1.237162256770509
+A,absences,1.1411232613295204
+B,"C(sex, Treatment(reference='F'))[T.M]",1.1788167500510982
+B,"C(school, Treatment(reference='GP'))[T.MS]",1.4377116431463293
+B,"C(address, Treatment(reference='U'))[T.R]",1.1917243694339668
+B,C(Medu)[T.1],20.23382205142654
+B,C(Medu)[T.2],24.16083794838358
+B,C(Medu)[T.3],20.36143401724598
+B,C(Medu)[T.4],24.231604068794997
+B,C(Fedu)[T.1],19.967612840716924
+B,C(Fedu)[T.2],22.509826933408476
+B,C(Fedu)[T.3],17.18246620391637
+B,C(Fedu)[T.4],17.32337761716791
+B,"C(studytime, Treatment(reference=1))[T.2]",1.484181984717939
+B,"C(studytime, Treatment(reference=1))[T.3]",1.4554883240367598
+B,"C(studytime, Treatment(reference=1))[T.4]",1.1972545203117053
+B,"C(failures, Treatment(reference=0))[T.1]",1.2935048331587937
+B,"C(failures, Treatment(reference=0))[T.2]",1.1515978947735659
+B,"C(failures, Treatment(reference=0))[T.3]",1.1212033868149212
+B,"C(schoolsup, Treatment(reference='no'))[T.yes]",1.133941802642209
+B,"C(famsup, Treatment(reference='no'))[T.yes]",1.090444253542642
+B,"C(internet, Treatment(reference='no'))[T.yes]",1.164675886804622
+B,age,1.2609756316893763
+B,absences,1.162286679985849
+B,G1,4.361202496312462
+B,G2,4.2332459297280405

@@ -1,0 +1,31 @@
+id,variant,metric,value,n
+S01,all grades,mean G3,11.906009244992296,649
+S01,all grades,mean difference F-M,0.8472486699778159,649
+S01,all grades,Spearman absences G3,-0.15851002809372583,649
+S01,all grades,Welch p F-M,0.0011245651360440646,649
+S01,all grades,paired difference,0.5069337442218799,649
+S01,all grades,Welch ANOVA p,5.18810921885241e-10,649
+S01,G3 > 0 (conditional estimand),mean G3,12.18769716088328,634
+S01,G3 > 0 (conditional estimand),mean difference F-M,0.7216930562427848,634
+S01,G3 > 0 (conditional estimand),Spearman absences G3,-0.2140859629084021,634
+S01,G3 > 0 (conditional estimand),Welch p F-M,0.0009001302709686941,634
+S01,G3 > 0 (conditional estimand),paired difference,0.6861198738170347,634
+S01,G3 > 0 (conditional estimand),Welch ANOVA p,3.871017479692208e-09,634
+S10,GP,mean G3,12.576832151300236,423
+S10,GP,mean difference F-M,0.9719613447665711,423
+S10,GP,Spearman absences G3,-0.19385837751364432,423
+S10,GP,Welch p F-M,0.00020653904137113866,423
+S10,GP,paired difference,0.5910165484633569,423
+S10,GP,Welch ANOVA p,2.402078079288165e-06,423
+S10,MS,mean G3,10.650442477876107,226
+S10,MS,mean difference F-M,1.0842465753424673,226
+S10,MS,Spearman absences G3,-0.17399008232331742,226
+S10,MS,Welch p F-M,0.043084675154984264,226
+S10,MS,paired difference,0.3495575221238938,226
+S10,MS,Welch ANOVA p,0.017193600370955357,226
+S12,"Mathematics (overlapping students, not independent validation)",mean G3,10.415189873417722,395
+S12,"Mathematics (overlapping students, not independent validation)",mean difference F-M,-0.9480923488276431,395
+S12,"Mathematics (overlapping students, not independent validation)",Spearman absences G3,0.017730669122425113,395
+S12,"Mathematics (overlapping students, not independent validation)",Welch p F-M,0.03957700303089975,395
+S12,"Mathematics (overlapping students, not independent validation)",paired difference,-0.4936708860759494,395
+S12,"Mathematics (overlapping students, not independent validation)",Welch ANOVA p,0.19641525513136762,395
